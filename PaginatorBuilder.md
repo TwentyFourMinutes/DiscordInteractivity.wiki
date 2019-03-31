@@ -1,5 +1,3 @@
-# PaginatorBuilder
-
 The `PaginatorBuilder` class allows you to create powerful and highly customizable paginated embed messages.
 
 ## Basic

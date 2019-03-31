@@ -1,5 +1,3 @@
-# CooldownAttribute
-
 The `CooldownAttribute` inherits `PreconditonAttribute` and enables cooldowns for each command in your Bot or whole modules.
 ```cs
 [Command("ping")]

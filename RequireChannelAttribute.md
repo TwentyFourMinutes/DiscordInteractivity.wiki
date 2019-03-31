@@ -1,5 +1,3 @@
-# RequireChannelAttribute
-
 The `RequireChannelAttribute` inherits `PreconditonAttribute` and only allows commands in your Bot or whole modules only to be executed by users with a ceratain role.
 ```cs
 [Command("ping")]

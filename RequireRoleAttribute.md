@@ -1,5 +1,3 @@
-# RequireRoleAttribute
-
 The `RequireRoleAttribute` inherits `PreconditonAttribute` and only allows commands in your Bot or whole modules only to be executed in certain channels.
 ```cs
 [Command("ping")]

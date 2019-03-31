@@ -1,5 +1,3 @@
-# WaitFor
-
 There are two useful methods which let you wait for a user reaction or a user message in a specific channel. You can specify the timeout `TimeSpan` as the last parameter of the method if you want to override the default one that is set in the `InteractivityServiceConfig`. If you want to specify the channel in which it should wait for, then use the extension method on the `IMessageChannel`.
 
 ## WaitForReactionAsync

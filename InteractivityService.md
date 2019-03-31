@@ -1,4 +1,3 @@
-# InteractivityService
 The `InteractivityService` has different constructors which let you enable different modules and settings.
 ## Basic Setup
 Create a new instance of the `InteractivityService` class an as constructor argument pass in your `DiscordSocketClient`
