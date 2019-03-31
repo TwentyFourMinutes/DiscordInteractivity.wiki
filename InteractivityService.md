@@ -13,9 +13,9 @@ public class Commands : Interactivity
 }
 ```
 Now you are able to use all the basic features of this Addon.
-- SendAndDeleteAsync
-- SendAndDeleteFileAsync
-- SendPaginatorAsync
+- ReplyAndDeleteAsync
+- ReplyAndDeleteFileAsync
+- ReplyPaginatorAsync
 - WaitForMessageAsync
 - WaitForReactionAsync
 - GetUptime
@@ -25,7 +25,7 @@ Now you are able to use all the basic features of this Addon.
 If you are out of `Context` you will find these methods either on your `InteractivityService` instance or as an extension method on your `IMessageChannel`.
 
 ## Custom Settings
-Sometimes you want to change the default values of your `InteractivityService` instance. You can simply do that by passing an `InteractivityServiceConfig` instance as the constructor parameter. Still you need to give the `InteractivityServiceConfig` your `DiscordSocketClient`# #  instance, after that you can change all the properties of the config.
+Sometimes you want to change the default values of your `InteractivityService` instance. You can simply do that by passing an `InteractivityServiceConfig` instance as the constructor parameter. Still you need to give the `InteractivityServiceConfig` your `DiscordSocketClient` instance, after that you can change all the properties of the config.
 ```cs
 var interactivity = new InteractivityService(new InteractivityServiceConfig
 {
@@ -34,7 +34,7 @@ var interactivity = new InteractivityService(new InteractivityServiceConfig
 });
 ```
 ## Enable the Profanity detection
-In order to enable this module you need to pass in an `ProfanityHandlerConfig` instance as the second parameter of your `InteractivityServiceConfig` constructor.
+In order to enable this module you need to pass in an `ProfanityHandlerConfig` instance as the second parameter of your `InteractivityServiceConfig` constructor. This will also allow you to change the behaviour of the detection system.
  ```cs
 var interactivity = new InteractivityService(new InteractivityServiceConfig
 {
@@ -45,7 +45,7 @@ var interactivity = new InteractivityService(new InteractivityServiceConfig
      ...
 }
 );
-```
+ ```
 After that you can subscribe to the `ProfanityAlert` event on your `InteractivityService` instance.
 ```cs
 interactivity.ProfanityAlert += ProfanityAlert;
