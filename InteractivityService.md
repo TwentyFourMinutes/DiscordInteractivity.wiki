@@ -59,5 +59,5 @@ The `ProfanityResult` contains information about what the system triggered and w
 You can also manually get the rating for a string. If you don't want the profanity filter to scan new messages add `ScanNewMessages = false` in the `ProfanityHandlerConfig`.
 
 ```cs
-interactivity.GetProfanityRating(TheStringToBeRated);
+var result = interactivity.GetProfanityRating(TheStringToBeRated);
 ```
