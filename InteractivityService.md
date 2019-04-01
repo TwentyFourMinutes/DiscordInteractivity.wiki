@@ -54,4 +54,10 @@ internal static Task ProfanityAlert(ProfanityResult arg)
      ...
 }
 ```
-The `ProfanityResult` contains information about what the system triggerd and which conditions got satisfied. Also the orignal `SocketMessage`.
+The `ProfanityResult` contains information about what the system triggered and which conditions got satisfied. Also you get the original `SocketMessage`.
+
+You can also manually get the rating for a string. If you don't want the profanity filter to scan new messages add `ScanNewMessages = false` in the `ProfanityHandlerConfig`.
+
+```cs
+interactivity.GetProfanityRating(TheStringToBeRated);
+```
