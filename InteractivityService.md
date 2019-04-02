@@ -61,3 +61,29 @@ You can also manually get the rating for a string. If you don't want the profani
 ```cs
 interactivity.GetProfanityRating(TheStringToBeRated);
 ```
+
+## Enable the Spam detection
+
+In order to enable this module you need to add this `SpamDetection = true` to your `InteractivityServiceConfig` where you can also set the `SpamCount` and `SpamDuration`.
+
+```cs
+var interactivity = new InteractivityService(new InteractivityServiceConfig
+{
+     DiscordClient = YourDiscordSocketClient,
+     SpamDetection = true
+});
+```
+
+After that you can subscribe to the `SpamDetected` event on your `InteractivityService` instance.
+
+```cs
+interactivity.SpamDetected += SpamDetected;
+...
+internal static Task SpamDetected(SocketGuildUser arg1, List<SocketUserMessage> arg2)
+{
+     ...
+}
+```
+
+The `SocketGuildUser` parameter gives you the user who spammed messages, where the `List<SocketUserMessage>` parameter gives you all messages that are captured and count towards the spam.
+
